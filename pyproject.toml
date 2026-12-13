@@ -1,0 +1,33 @@
+[project]
+name = "tvshows-bacckend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "kogutbohdan", email = "bohdan.v.kohut@ukd.edu.ua" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "alembic>=1.20.1",
+    "asyncpg>=0.32.0",
+    "dnspython>=2.9.2",
+    "fastapi[standard]>=0.162.0",
+    "opentelemetry-api>=1.45.2",
+    "psycopg[binary]>=3.3.6",
+    "pwdlib[argon2]>=0.3.1",
+    "pydantic-settings>=2.16.2",
+    "sqlalchemy[asyncio]>=2.1.6",
+]
+
+[project.scripts]
+tvshows-bacckend = "tvshows_bacckend:main"
+
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "bandit>=1.9.4",
+    "pip-audit>=2.9.0",
+]
